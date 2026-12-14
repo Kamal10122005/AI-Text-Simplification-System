@@ -1,0 +1,33 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Vector databases and local indexes
+chroma_db/
+chroma_db_backup/
+*.sqlite3
+*.db
+
+# Downloaded model files
+*.safetensors
+*.bin
+
+# Private healthcare documents
+Patient/
+data/raw/
+data/processed/
+data/knowledge\ base/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
